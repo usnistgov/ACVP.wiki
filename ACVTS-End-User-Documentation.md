@@ -6,6 +6,8 @@ This document seeks to guide users through the ACVTS validation process from a h
 
 # Terminology
 
+A critical part of using the ACVTS is understanding the terms and concepts used within it.  These are a few of the most important terms and definitions:
+
 **Test Session**
 
 A collection of one or more vector set objects.  Contains all the testing associated with a single certification request and contains a “passed” field.  A test session is one of the three requirements of a certification request
