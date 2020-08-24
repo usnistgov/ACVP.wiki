@@ -35,3 +35,8 @@ The ACVTS system requires three parts to produce a certificate:
 
 ## Step 1: Registration
 To begin testing, a user must assemble a registration object, which contains the various algorithms for which the user wishes to test the implementation under test (IUT).  For example, a simple registration might look like:
+
+<div align="center" style="text-align:center;">
+<img src="https://user-images.githubusercontent.com/70036163/91083630-9a446a80-e618-11ea-9409-c2de46d83049.png"><br />
+Figure 1: Sample AES-CBC Registration
+</div>
