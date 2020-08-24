@@ -4,4 +4,6 @@ The goal for this project is to provide a messaging protocol that can be used wi
 
 If you are new to this system, please read the [ACVTS User Introduction](ACVTS-End-User-Documentation)
 
+If you are looking for the detailed ACVP Specification, please go to [usnistgov.github.io/ACVP/](usnistgov.github.io/ACVP/) 
+
 If you are looking for details about the underlying authentication mechanism used by the API, please read the [Credentials Specification for Accessing ACVTS](Credentials-Specification-for-Accessing-ACVP)
