@@ -41,6 +41,7 @@ To begin testing, a user must assemble a registration object, which contains the
 <img src="https://user-images.githubusercontent.com/70036163/91083630-9a446a80-e618-11ea-9409-c2de46d83049.png"><br />
 Figure 1: Sample AES-CBC Registration
 </div>
+<br />
 
 This registration would mean that the user is testing for AES-CBC encrypt-only and 256-bit key length only.  A registration could contain anything from one to hundreds of algorithms, per the user’s testing needs.
 
@@ -72,14 +73,16 @@ The relationship of the various metadata objects is outlined below:
 <img src="https://user-images.githubusercontent.com/70036163/91088871-bfd57200-e620-11ea-9d66-dd9ae974cb53.png"><br />
 Figure 2: Metadata object types and their relationships
 </div>
+<br />
 
 When a metadata object or certification is requested, it goes into the “Workflow Queue” to be reviewed by a NIST staff member and either approved or rejected.  As such, after creating a metadata object, the user is given a “request” with a status which they can check until the NIST reviewer has approved it.  Once a metadata object is created, it can be used repeatedly, and this behavior is, in fact, encouraged, to cut down on data duplication and duplication of work. We highly encourage re-use of metadata objects. If for example, an address needs to be updated, by reusing the same Organization across multiple validations, one request is needed rather than a request for each validation made. 
 
 <div align="center">
     <i><strong>Note:</strong> The workflow queue is set to auto-approve in the demo environment.</i>
 </div>
+<br />
 
-Because of the auto-approve behavior in the demo environment, the requests will turn around very quickly.  In production, on the other hand, the ACVTS team is requiring users to email acvts-prod@nist.gov and list each request that the user would like approved.  This email step is a temporary one, but is helping keep mistakenly-submitted requests from being approved while the user base is learning and ironing out their internal workflows.
+Because of the auto-approve behavior in the demo environment, the requests will turn around very quickly.  In production, on the other hand, the ACVTS team is requiring users to email [www.github.com/usnistgov/acvp](mailto:www.github.com/usnistgov/acvp) and list each request that the user would like approved.  This email step is a temporary one, but is helping keep mistakenly-submitted requests from being approved while the user base is learning and ironing out their internal workflows.
 
 ## Step 3: Certifying a Test Session
 Once the user has the three requirements needed to certify a Test Session, the “PASSED” test session, an operating environment metadata object, and an implementation metadata object, they may request a certificate, or “certify”, performed via a PUT on the test session URL.
