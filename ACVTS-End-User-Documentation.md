@@ -1,6 +1,6 @@
 # Purpose
 
-It has been observed that the existing ACVTS documentation is largely aimed at those users developing an ACVP API client, and as such, is extensive and highly in-depth.  It has also been noted that the ACVTS user base has many users who do not wish to develop a client from scratch, but seek to utilize an existing client to perform validations.  These users likely find the dense specification document overly-deep and largely superfluous to their day-to-day operation.  As such, as more user-centric documentation or introduction document was deemed necessary.
+It has been observed that the existing ACVTS documentation is largely aimed at those users developing an ACVP API client, and as such, is extensive and highly in-depth.  It has also been noted that the ACVTS user base has many users who do not wish to develop a client from scratch, but seek to utilize an existing client to perform validations.  These users likely find the dense specification document overly-deep and largely superfluous to their day-to-day operation.  As such, a more user-centric documentation or introductory document was deemed necessary.
 
 This document seeks to guide users through the ACVTS validation process from a high level, walking through the workflow while avoiding, as far as possible, the complexities of the underlying API.
 
