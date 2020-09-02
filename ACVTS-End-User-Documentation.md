@@ -95,6 +95,8 @@ Once the user has the three requirements needed to certify a Test Session, the �
 
 Details vary, but the user will use their client of choice to request certification.  It is at this point that the anonymous test session is associated with its relevant metadata and becomes no longer anonymous.
 
+Like metadata creation or update requests, certification create a workflow request as well.  As such, the user is asked to email [acvts-prod@nist.gov](mailto:acvts-prod@nist.gov) and list each request that they would like approved.
+
 In simpler terms, if the ACVTS were a college exam, the test session is the raw question and answer sheet, while the certification process is the process of writing the test-taker’s name and course of study at the top of the page.  ACVTS cannot accept a test without all three parts, just like the professor cannot accept an exam without answers, a name, and a course of study written at the top.  Moreover, the student can write their name anytime, before, during, or after completing the exam, as long as it’s written before submission.
 
 # Support/Contributions
