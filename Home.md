@@ -4,6 +4,9 @@ The goal for this project is to provide a messaging protocol that can be used wi
 
 If you are new to this system, please read the [ACVTS User Introduction](ACVTS-End-User-Documentation)
 
-If you are looking for the detailed ACVP Specification, please go to [https://usnistgov.github.io/ACVP/](http://usnistgov.github.io/ACVP/) 
+If you need detailed documentation, please review one of the following specifications.
 
-If you are looking for details about the underlying authentication mechanism used by the API, please read the [Credentials Specification for Accessing ACVTS](Credentials-Specification-for-Accessing-ACVP)
+ACVP Specifications:
+* Algorithm Specification: [https://usnistgov.github.io/ACVP/](http://usnistgov.github.io/ACVP/) 
+* Protocol Specification: [https://usnistgov.github.io/ACVP/draft-fussell-acvp-spec.html](https://usnistgov.github.io/ACVP/draft-fussell-acvp-spec.html) 
+* Credentials Specification: [Credentials Specification for Accessing ACVTS](Credentials-Specification-for-Accessing-ACVP)
