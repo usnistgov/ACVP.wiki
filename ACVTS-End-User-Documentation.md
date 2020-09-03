@@ -99,7 +99,30 @@ Like metadata creation or update requests, certification create a workflow reque
 
 In simpler terms, if the ACVTS were a college exam, the test session is the raw question and answer sheet, while the certification process is the process of writing the test-taker’s name and course of study at the top of the page.  ACVTS cannot accept a test without all three parts, just like the professor cannot accept an exam without answers, a name, and a course of study written at the top.  Moreover, the student can write their name anytime, before, during, or after completing the exam, as long as it’s written before submission.
 
+# Metadata Maintenance
+
+Any time before or after a validation is completed, a user may need to change something about the metadata objects involved.  For example, updating the phone number of a person, or fixing a typo in a product or vendor name.
+
+Metadata reuse is an important core function of the ACVTS in order to reduce data duplication and administrative overhead.  It is encouraged, and in fact will be required in so far as practical, that a user reuse data when it is feasible and sensible to do so.
+
+For example, if a lab is certifying five different products from the same company, they would be expected to create one metadata object of type "Organization" and use it across all five validations.
+
+One benefit of this process is that, when a piece of that organization's metadata needs updating, instead of requesting and approving 5 times, the user only needs to request once, and the approver only needs to approve once.  This results in far less overhead and a faster and more streamlined validation process.
+
+It is important to note that all metadata update requests create workflow requests, just like "new" metadata requests.  As such, the same process is required of the user, to email [acvts-prod@nist.gov](mailto:acvts-prod@nist.gov), listing the request IDs needing approval.
+
+# How to Gain Access to ACVTS
+
+There are two environments in the ACVTS, the demo environment and the production environment.  A user wishing to access the production environment must first gain access to the demo environment and demonstrate proficiency by completing a validation.
+
+To gain access the demo environment, please send an email to [acvts-demo@nist.gov](mailto:acvts-demo@nist.gov) with the subject line 'CSR REQUEST FOR ACCESS TO DEMO'.  You will recieve instructions regarding how to create and upload your CSR file.  After uploading your CSR file, your file will be processed on the next Monday (or Tuesday in case of a holiday) and you will be sent your credential for access to the demo environment.
+
+In order to access the production environment, a user must complete a validation in the demo environment.  When this has been completed, please email [acvts-prod@nist.gov](mailto:acvts-prod@nist.gov) with the subject line 'CSR REQUEST FOR ACCESS TO PROD'.  Thereafterm the process is identical to that of the demo environment.
+
+<i>Please note, while production access can be granted with even a minimal validation in demo, a user is only permitted to use a given algorithm in production if they have, at least once before, received a validation in demo using that algorithm.</i>
+
 # Support/Contributions
+
 Development of the ACVP process can be divided into three parts: the ACVP protocol, client development, and server development.  
 
 The ACVP protocol itself is developed and maintained by a collection of contributors, including NIST and several other entities.  NIST develops the ACVTS server in-house, with no outside contributors.  Clients are developed by third parties, adhering to the specification in order to communicate with the server.
@@ -108,7 +131,7 @@ Any issues with a client tool must be directed to the client developer, while an
 
 We encourage users to be active in the development and maintenance of the ACVP protocol using the public GitHub repository.
 
-#Rules
+# Rules
 
 * Do not publicly share your TOTP seed or a password generated from the TOTP seed.  Please remove these from any issues while posting to GitHub.
 * Do not publicly share any JWT values.  Please remove these from any issues while posting to GitHub.
