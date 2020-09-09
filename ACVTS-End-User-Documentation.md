@@ -101,7 +101,7 @@ In simpler terms, if the ACVTS were a college exam, the test session is the raw 
 
 # Metadata Maintenance
 
-Any time before or after a validation is completed, a user may need to change something about the metadata objects involved.  For example, updating the phone number of a person, or fixing a typo in a product or vendor name.
+Any time before or after a validation is completed, a user may need to change something about the metadata objects involved.  For example, updating the phone number of a person, or fixing a typo in an implementation or organization name.
 
 Metadata reuse is an important core function of the ACVTS in order to reduce data duplication and administrative overhead.  It is encouraged, and in fact will be required in so far as practical, that a user reuse data when it is feasible and sensible to do so.
 
