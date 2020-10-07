@@ -2,7 +2,7 @@ The [CAVP FAQ Document](https://csrc.nist.gov/csrc/media/projects/cryptographic-
 
 The requirement that the implementation be of type "firmware" still stands and is straightforward on ACVTS.
 
-However, in the era of the ACVTS, some clarification of the OE requirement appears necessary.  As such, please use the following format for specifying the operating environment when a simulator was used in testing.
+Regarding the OE, please use the following format for specifying the operating environment when a simulator was used in testing.
 
 ```json
 {
