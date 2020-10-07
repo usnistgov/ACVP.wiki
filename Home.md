@@ -6,10 +6,10 @@ If you are new to this system, please read the [ACVTS User Introduction](ACVTS-E
 
 If you need detailed documentation, please review one of the following specifications.
 
-ACVP Specifications:
+**ACVP Specifications**
 * Algorithm Specification: [https://usnistgov.github.io/ACVP/](http://usnistgov.github.io/ACVP/) 
 * Protocol Specification: [https://usnistgov.github.io/ACVP/draft-fussell-acvp-spec.html](https://usnistgov.github.io/ACVP/draft-fussell-acvp-spec.html) 
 * Credentials Specification: [Credentials Specification for Accessing ACVTS](Credentials-Specification-for-Accessing-ACVP)
 
-Helpful ACVTS Resources
+**Helpful ACVTS Resources**
 * [How to handle OEs when using simulators in ACVTS testing](The-use-of-hardware-simulators-in-ACVTS-validations)
