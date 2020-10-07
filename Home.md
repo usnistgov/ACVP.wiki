@@ -12,4 +12,4 @@ If you need detailed documentation, please review one of the following specifica
 * Credentials Specification: [Credentials Specification for Accessing ACVTS](Credentials-Specification-for-Accessing-ACVP)
 
 **Helpful ACVTS Resources**
-* [How to handle OEs when using simulators in ACVTS testing](The-use-of-hardware-simulators-in-ACVTS-validations)
+* [How to handle OEs when using simulators in ACVTS testing](How-to-handle-OEs-when-using-simulators-in-ACVTS-testing)
