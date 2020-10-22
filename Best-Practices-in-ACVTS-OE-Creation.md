@@ -1,0 +1,54 @@
+Best Practices in OE Creation
+
+### Traditional Software on an Operating System
+
+Most operating environments will generally be of the format "A on B" in which A is an operating system and B is a processor.  For example, "Windows 10 Professional (64 bit) on Intel Core i7-4790k".
+
+In these cases, the dependencies should be two, one of type "OS" or "Operating System" and one of type "Processor" or "CPU".  The dependency fields are free-form, and as such, can be whatever most correctly describes the operating environment upon which testing occurred.  But these above are the most common.
+
+For example, an operating environment named "Windows 10 Professional (64 bit) on Intel Core i7-4790k" would be defined in the raw JSON as follows:
+
+```json
+[
+    {"acvVersion": "{acvp-version}"},
+    {
+        "name": "Windows 10 Professional (64 bit) on Intel Core i7-4790k",
+        "dependencyUrls": [
+            {
+                "type": "Operating System",
+                "name": "Windows 10 Professional (64 bit)",
+                "description": "<A short description, if applicable>"
+            },
+            {
+                "type": "Processor",
+                "name": "Intel Core i7-4790k",
+                "description": "<A short description, if applicable>"
+            }
+        ]
+    }
+]
+```
+
+Also, please note, if another piece of software runs between the implementation under test and the operating system, perhaps something like OpenSSL or Windows .NET for example, it is entirely reasonable to continue the "A on B on C" construction as long as needed.  For example, "Windows .NET Core 3.0 on Windows 10 Professional (64 bit) on Intel i7-4790k".  The above JSON structure would be extended likewise, adding on more dependency of type "Software".
+
+This general concept is how all operating environments should be defined.  Always think "A on B".
+
+### Firmware running directly on a processor
+
+Often, there is no traditional operating system between a software and its processor.  In these cases, the same logic applies, simply without the operating system.  As such, in cases of firmware running directly on hardware, the operating environment contains only one dependency.  As does the name.  For example:
+
+```json
+[
+    {"acvVersion": "{acvp-version}"},
+    {
+        "name": "ACME CPU 1234",
+        "dependencyUrls": [
+            {
+                "type": "Processor",
+                "name": "ACME CPU 1234",
+                "description": "<A short description, if applicable>"
+            }
+        ]
+    }
+]
+```
