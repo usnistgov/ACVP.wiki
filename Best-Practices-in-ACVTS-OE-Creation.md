@@ -1,6 +1,4 @@
-Best Practices in OE Creation
-
-### Traditional Software on an Operating System
+## Traditional Software on an Operating System
 
 Most operating environments will generally be of the format "A on B" in which A is an operating system and B is a processor.  For example, "Windows 10 Professional (64 bit) on Intel Core i7-4790k".
 
@@ -33,7 +31,7 @@ Also, please note, if another piece of software runs between the implementation 
 
 This general concept is how all operating environments should be defined.  Always think "A on B".
 
-### Firmware running directly on a processor
+## Firmware running directly on a processor
 
 Often, there is no traditional operating system between a software and its processor.  In these cases, the same logic applies, simply without the operating system.  As such, in cases of firmware running directly on hardware, the operating environment contains only one dependency.  As does the name.  For example:
 
