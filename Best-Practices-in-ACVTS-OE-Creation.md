@@ -1,4 +1,4 @@
-## Traditional Software on an Operating System
+## General
 
 Most operating environments will generally be of the format "A on B" in which A is an operating system and B is a processor.  For example, "Windows 10 Professional (64 bit) on Intel Core i7-4790k".
 
@@ -27,11 +27,11 @@ For example, an operating environment named "Windows 10 Professional (64 bit) on
 ]
 ```
 
-Also, please note, if another piece of software runs between the implementation under test and the operating system, perhaps something like OpenSSL or Windows .NET for example, it is entirely reasonable to continue the "A on B on C" construction as long as needed.  For example, "Windows .NET Core 3.0 on Windows 10 Professional (64 bit) on Intel i7-4790k".  The above JSON structure would be extended likewise, adding on more dependency of type "Software".
+Also, please note, if another piece of software runs between the implementation under test and the operating system, perhaps something like OpenSSL or Windows .NET, it is entirely reasonable to continue the "A on B on C" construction as long as needed.  For example, "Windows .NET Core 3.0 on Windows 10 Professional (64 bit) on Intel i7-4790k".  The above JSON structure would be extended likewise, adding one more dependency of type "Software".
 
-This general concept is how all operating environments should be defined.  Always think "A on B".
+This general concept is how all operating environments should be defined.  Always think "A on B".  And remember, the implementation under test should never appear in the operating environment.  That should always be a separate implementation object.
 
-## Firmware running directly on a processor
+## Special Case: Firmware running directly on a processor
 
 Often, there is no traditional operating system between a software and its processor.  In these cases, the same logic applies, simply without the operating system.  As such, in cases of firmware running directly on hardware, the operating environment contains only one dependency.  As does the name.  For example:
 
