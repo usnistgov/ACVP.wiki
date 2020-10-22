@@ -35,7 +35,7 @@ This general concept is how all operating environments should be defined.  Alway
 
 Dependencies are the lowest level of metadata object and have the greatest level of freedom in their definition.  While the fields within a dependency are free-from and can include or exclude whatever a user wishes, there is one important best practice to remember: dependencies should always contain at least a "name" and "type".  A "description" is also commonplace but not as critical.  Please see JSON sample in the above section for a sample dependency object format.
 
-## Special Case: Firmware running directly on a processor
+## Special Case: Firmware implementation running directly on a processor
 
 Often, there is no traditional operating system between a software and its processor.  In these cases, the same logic applies, simply without the operating system.  As such, in cases of firmware running directly on hardware, the operating environment contains only one dependency.  For example:
 
