@@ -14,3 +14,4 @@ If you need detailed documentation, please review one of the following specifica
 **Helpful ACVTS Resources**
 * [Guidelines for ACVTS OE and Dependency Creation and Management](Guidelines-for-ACVTS-OE-and-Dependency-Creation-and-Management)
 * [Finding ACVTS Metadata IDs of Legacy Validation Data](Finding-ACVTS-Metadata-IDs-of-Legacy-Validation-Data)
+* [How to Handle a Failed Vector Set in Production](How-to-Handle-a-Failed-Vector-Set-in-Production)
