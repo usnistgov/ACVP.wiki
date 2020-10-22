@@ -37,7 +37,7 @@ Dependencies are the lowest level of metadata object and have the greatest level
 
 ## Special Case: Firmware running directly on a processor
 
-Often, there is no traditional operating system between a software and its processor.  In these cases, the same logic applies, simply without the operating system.  As such, in cases of firmware running directly on hardware, the operating environment contains only one dependency.  As does the name.  For example:
+Often, there is no traditional operating system between a software and its processor.  In these cases, the same logic applies, simply without the operating system.  As such, in cases of firmware running directly on hardware, the operating environment contains only one dependency.  For example:
 
 ```json
 [
