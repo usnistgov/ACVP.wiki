@@ -31,6 +31,10 @@ Also, please note, if another piece of software runs between the implementation 
 
 This general concept is how all operating environments should be defined.  Always think "A on B".  And remember, the implementation under test should never appear in the operating environment.  That should always be a separate implementation object.
 
+## Dependency Data
+
+Dependencies are the lowest level of metadata object and have the greatest level of freedom in their definition.  While the fields within a dependency are free-from and can include or exclude whatever a user wishes, there is one important best practice to remember: dependencies should always contain at least a "name" and "type".  A "description" is also commonplace but not as critical.  Please see JSON sample in the above section for a sample dependency object format.
+
 ## Special Case: Firmware running directly on a processor
 
 Often, there is no traditional operating system between a software and its processor.  In these cases, the same logic applies, simply without the operating system.  As such, in cases of firmware running directly on hardware, the operating environment contains only one dependency.  As does the name.  For example:
