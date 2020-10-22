@@ -13,3 +13,4 @@ If you need detailed documentation, please review one of the following specifica
 
 **Helpful ACVTS Resources**
 * [How to handle OEs when using simulators in ACVTS testing](How-to-handle-OEs-when-using-simulators-in-ACVTS-testing)
+* [Finding ACVTS Metadata IDs of Legacy Validation Data](Finding-ACVTS-Metadata-IDs-of-Legacy-Validation-Data)
