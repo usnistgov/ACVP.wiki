@@ -2,7 +2,7 @@
 
 Most operating environments will generally be of the format "A on B" in which A is an operating system and B is a processor.  For example, "Windows 10 Professional (64 bit) on Intel Core i7-4790k".
 
-In these cases, the dependencies should be two, one of type "OS" or "Operating System" and one of type "Processor" or "CPU".  The dependency fields are free-form, and as such, can be whatever most correctly describes the operating environment upon which testing occurred.  But these above are the most common.
+In these cases, the dependencies should be two in number: one of type "OS" or "Operating System" and one of type "Processor" or "CPU".  The dependency fields are free-form, and as such, can be whatever most correctly describes the operating environment upon which testing occurred.  But these above are the most common.
 
 For example, an operating environment named "Windows 10 Professional (64 bit) on Intel Core i7-4790k" would be defined in the raw JSON as follows:
 
