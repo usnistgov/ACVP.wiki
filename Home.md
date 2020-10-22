@@ -12,5 +12,5 @@ If you need detailed documentation, please review one of the following specifica
 * Credentials Specification: [Credentials Specification for Accessing ACVTS](Credentials-Specification-for-Accessing-ACVP)
 
 **Helpful ACVTS Resources**
-* [How to handle OEs when using simulators in ACVTS testing](How-to-handle-OEs-when-using-simulators-in-ACVTS-testing)
+* [Guidelines for ACVTS OE and Dependency Creation and Management](Guidelines-for-ACVTS-OE-and-Dependency-Creation-and-Management)
 * [Finding ACVTS Metadata IDs of Legacy Validation Data](Finding-ACVTS-Metadata-IDs-of-Legacy-Validation-Data)
