@@ -12,6 +12,7 @@ If you need detailed documentation, please review one of the following specifica
 * Credentials Specification: [Credentials Specification for Accessing ACVTS](Credentials-Specification-for-Accessing-ACVP)
 
 **Helpful ACVTS Resources**
+* [Guidelines and Best Practices for ACVP Update Requests](Guidelines-and-Best-Practices-for-ACVP-Update-Requests)
 * [Guidelines for ACVTS OE and Dependency Creation and Management](Guidelines-for-ACVTS-OE-and-Dependency-Creation-and-Management)
 * [Finding ACVTS Metadata IDs of Legacy Validation Data](Finding-ACVTS-Metadata-IDs-of-Legacy-Validation-Data)
 * [How to Handle a Failed Vector Set in Production](How-to-Handle-a-Failed-Vector-Set-in-Production)
