@@ -5,7 +5,8 @@ Updates in the ACVTS are performed by issuing a "PUT" to the endpoint pertaining
 Per the [ACVP Specification](https://usnistgov.github.io/ACVP/draft-fussell-acvp-spec.html#name-update-an-existing-vendor) the body of the PUT request contains:
 
 ```
-... any subset of the updateable properties. If a property is not included its value is not changed. A null value for a property indicates the value should be removed
+... any subset of the updateable properties. If a property is not included its value is not changed.
+A null value for a property indicates the value should be removed
 ```
 
 As such, if a user wishes to update the an organization object's name and nothing else, the body would consist only of:
