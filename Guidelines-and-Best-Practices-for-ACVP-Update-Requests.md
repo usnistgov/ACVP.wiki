@@ -25,7 +25,7 @@ As a rule of thumb, it may help to remember that: **the server always seeks to m
 
 ## Updating array fields
 
-In line with the ethos of the above rule of thumb, When updating an array field, the server will make the existing value match the value which is submitted.
+In line with the above rule of thumb, When updating an array field, the server will make the existing value match the value which is submitted.
 
 As such, if a user wishes to remove a given object from an array field, the user need only submit the array field without the one they wish to remove.  For example, if an object's addresses field contains the following:
 
