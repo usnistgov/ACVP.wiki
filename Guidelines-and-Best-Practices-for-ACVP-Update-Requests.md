@@ -79,7 +79,7 @@ For example, if an organization's address array consists of:
     {
         "addresses" : [
             { "url" : "/acvp/v1/vendors/12345/addresses/1"},
-            { "url" : "/acvp/v1/vendors/12345/addresses/3"},
+            { "url" : "/acvp/v1/vendors/12345/addresses/2"},
             {
                 "street1" : "123 Main Street",
                 "locality" : "Any Town",
