@@ -75,3 +75,24 @@ Regarding the OE, please use the following format for specifying the operating e
     ]
 }
 ```
+
+## Special Case: Hardware
+
+In most cases, the OE for hardware implementations should be simply the name of the hardware implementation.  The OE would contain simply one dependency, also named the same thing as the implementation, i.e.:
+
+```json
+{
+    "name": "Sample Hardware ABC",
+    "dependencies": [
+        {
+            "name": "Sample Hardware ABC ",
+            "type": "hardware",
+            "description": "<A short description, if applicable>"
+        }
+    ]
+}
+```
+
+While this may initially seem duplicative, this data format is requested such that the data in the database is useful, specifically the OE data.  This is especially important in light of future features which are in development utilizing OE and Dependency data.  Providing filler values like "N/A" not only cause data duplication, but provides no useful inputs for these future feature sets.
+
+NOTE: We are aware that "N/A" is an allowed value per past CAVP FAQ documentation.  If requested, certification of hardware implementations using that value can be allowed to occur.  However, users are encouraged to avoid that when possible, utilizing the above pattern for OE data.
