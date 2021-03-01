@@ -1,6 +1,6 @@
 ## General Update Formatting
 
-Updates in the ACVTS are performed by issuing a "PUT" to the endpoint pertaining to the object to be updated.  For example, to update the Organization iobject with ID 12345, a client would issue a ```PUT``` to ```/vendors/12345```.
+Updates in the ACVTS are performed by issuing a "PUT" to the endpoint pertaining to the object to be updated.  For example, to update the Organization object with ID 12345, a client would issue a ```PUT``` to ```/vendors/12345```.
 
 Per the [ACVP Specification](https://usnistgov.github.io/ACVP/draft-fussell-acvp-spec.html#name-update-an-existing-vendor) the body of the PUT request contains:
 
