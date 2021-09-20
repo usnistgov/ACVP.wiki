@@ -1,6 +1,6 @@
 ## Vector Set Failures
 
-**Important**: _While the ACVTS Demo environment, as a feature of it's development-and-testing-oriented focus, allows for resubmission of a vector set after a failure, the production environment does not allow such resubmissions._
+**Important**: _While the ACVTS Demo environment, as a feature of its development-and-testing-oriented focus, allows for resubmission of a vector set after a failure, the production environment does not allow such resubmissions._
 
 Once a vector set has failed in production, if a user does not wish to simply abandon the entire test session, re-register and re-test, the correct course of action is to delete the failing vector set from the test session ([ACVP Specification Section 10.17.3](https://usnistgov.github.io/ACVP/draft-fussell-acvp-spec.html#section-10.17.3)), as resubmission in not allowed in production.
 
