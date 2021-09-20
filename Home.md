@@ -7,7 +7,7 @@ If you are new to this system, please read the [ACVTS User Introduction](ACVTS-E
 If you need detailed documentation, please review one of the following specifications.
 
 **ACVP Specifications**
-* Algorithm Specification: [https://pages.nist.gov/ACVP/#supported](https://pages.nist.gov/ACVP/#supported) 
+* Algorithm Specifications: [https://pages.nist.gov/ACVP/#supported](https://pages.nist.gov/ACVP/#supported) 
 * Protocol Specification: [https://pages.nist.gov/ACVP/](https://pages.nist.gov/ACVP/) 
 * Credentials Specification: [Credentials Specification for Accessing ACVTS](Credentials-Specification-for-Accessing-ACVP)
 
