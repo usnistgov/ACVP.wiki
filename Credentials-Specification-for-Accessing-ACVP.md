@@ -66,14 +66,14 @@ Note: That the “password” value is a string and the one-time password could 
    {"accessToken": "<ACCESS TOKEN>"}
 ]
 ```
-3. POST the registration to **/acvp/v1/register** with the following in the header: 
+3. POST the registration to **/acvp/v1/testSessions** with the following in the header: 
 Authorization: Bearer `<accessToken>`
 
 4.  Receive the response
 ```
 [
    {"acvVersion": "0.x"},
-   {"capabilityResponse": {"vectorSets": [{"vsId": <VECTOR SET ID>}]},
+   {{"vectorSets": [{"vsId": <VECTOR SET ID>}]},
     "testSession": {"testId": <TEST SESSION ID>},
     "accessToken": "<ACCESS TOKEN>"}
 ]
