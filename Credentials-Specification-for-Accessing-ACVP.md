@@ -50,73 +50,30 @@ The workflow authorization flows are shown in the figure below. ![Authorization 
 
 Note that all HTTP requests listed are over TLS. Note also that to re-authenticate in this context when the JWT is expired the client needs to submit only the new OTP value using the TLS session previously established. In other words, the client would need to perform only the actions shown in section "Two-factor authentication flows" above that correspond to the second factor authentication and reuse the 2-way TLS session as a first factor authentication as long as the TLS session is active. The basic process flows as follows. 
 
-1. POST the following to **/acvp/v1/login** <br/>
-```
-[
-   {"acvVersion": "0.x"},
-   {"password":"<ONE TIME PASSWORD>"}
-]
-```
-Note: That the “password” value is a string and the one-time password could include one or more leading zeros that are expected to be provided up to the number of digits specified above.
+1. `POST` a login request to `/acvp/v1/login`.
 
-2. Receive the response  
-```
-[
-   {"acvVersion": "0.x"},
-   {"accessToken": "<ACCESS TOKEN>"}
-]
-```
-3. POST the registration to **/acvp/v1/testSessions** with the following in the header: 
-Authorization: Bearer `<accessToken>`
+2. Receive the response which contains an `accessToken` for the current session. 
 
-4.  Receive the response
-```
-[
-   {"acvVersion": "0.x"},
-   {{"vectorSets": [{"vsId": <VECTOR SET ID>}]},
-    "testSession": {"testId": <TEST SESSION ID>},
-    "accessToken": "<ACCESS TOKEN>"}
-]
-```
-NOTE: The access token will be different than one the received from **/acvp/v1/login**, and should be used for all the subsequent requests for this test session. 
+3. `POST` the registration to `/acvp/v1/testSessions` with the `accessToken` in the Authorization header.
 
-5.  GET **/validation/acvp/vectors?vsId=`<VECTOR SET ID>`** with following in the header
-Authorization: Bearer `<accessToken>`
+4. Receive the response which contains the test session ID, vector set IDs, and a new `accessToken` that contains claims for this data.
 
-6. Receive the vector set 
+5. `GET /acvp/v1/testSessions/<Test Session ID>/vectorSets/<Vector Set ID>` with the `accessToken` the Authorization header to receive the prompt for the vector set.
 
-7. POST the answers to **/acvp/v1/vectors?vsId=`<VECTOR SET ID>`** with following in the header
-Authorization: Bearer `<accessToken>`
+6. `POST` the answers to `/acvp/v1/testSessions/<Test Session ID>/vectorSets/<Vector Set ID>` with the `accessToken` the Authorization header.
 
-8. GET **/acvp/v1/results?vsId=`<VECTOR SET ID>`** with following in the header
-Authorization: Bearer `<accessToken>`
+7. `GET /acvp/v1/testSessions/<Test Session ID>/vectorSets/<Vector Set ID>/results` with the `accessToken` the Authorization header to receive the results. 
 
-9. Receive the results for the vector set
+The access tokens received from either the `/acvp/v1/login` endpoint or the `/acvp/v1/testSessions` registration endpoint are set to expire after a pre-defined period, and will result in a “401 Unauthorized” HTTP status code when used outside of this window. The following process will allow the client to refresh the token. 
 
-The access tokens received from either the **/acvp/v1/login** endpoint or the **/acvp/v1/register** endpoint are set to expire after a pre-defined period, and will result in a “401 Unauthorized” HTTP status code when used outside of this window. The following process will allow the client to refresh the token. 
+1. `POST` to `/acvp/v1/login` with the expired `accessToken` and a freshly generated TOTP. 
 
-1. POST the following to **/acvp/v1/login**
-```
-[
-   {"acvVersion": "0.x"},
-   {"password":"<ONE TIME PASSWORD>",
-    "accessToken":"<EXPIRED ACCESS TOKEN>"}
-]
-```
-2. Receive the response
-```
-[
-   {"acvVersion":"0.x"},
-   {"accessToken":"<ACCESS TOKEN>"}
-]
-```
-
-This access token can now be used to continue working with the test session as described in the previous workflow.
+2. Receive the response with an updated `accessToken` with the same claims as the previous `accessToken`. This will allow access to the same vector sets and test session as the previous token. 
 
 ### Additional considerations
-The TLS protocols used for authentication shall be version 1.2 or higher. The ciphersuites chosen for each TLS session shall use Federal Information Processing Standard (FIPS)-approved and validated algorithm primitives. The negotiated ciphersuite for each TLS session shall use an authenticated encryption with additional data (AEAD) symmetric block cipher, such as the Galois Counter mode of the Advanced Encryption Standard [AES-GCM](https://doi.org/10.6028/NIST.SP.800-38D).  
+The TLS protocols used for authentication shall be version 1.2 or higher. The cipher-suites chosen for each TLS session shall use Federal Information Processing Standard (FIPS)-approved and validated algorithm primitives. The negotiated cipher-suite for each TLS session shall use an authenticated encryption with additional data (AEAD) symmetric block cipher, such as the Galois Counter mode of the Advanced Encryption Standard [AES-GCM](https://doi.org/10.6028/NIST.SP.800-38D).  
 
-The Partner ACVP Proxy server and the Partner TOTP server shall be deployed on the enterprise intranet and may use other protocols, such as the Internet Protocol Security (IPSec) for communication between themselves. If the Internet Key Exchange version 2 (IKEv2) protocol is used for key establishment, it shall use FIPS-approved and validated algorithm primitives. The negotiated ciphersuite for the resulting session shall use an AEAD symmetric block cipher, such as [AES-GCM](https://doi.org/10.6028/NIST.SP.800-38D).
+The Partner ACVP Proxy server and the Partner TOTP server shall be deployed on the enterprise intranet and may use other protocols, such as the Internet Protocol Security (IPSec) for communication between themselves. If the Internet Key Exchange version 2 (IKEv2) protocol is used for key establishment, it shall use FIPS-approved and validated algorithm primitives. The negotiated cipher-suite for the resulting session shall use an AEAD symmetric block cipher, such as [AES-GCM](https://doi.org/10.6028/NIST.SP.800-38D).
  
 The TOTP server shall authenticate the Proxy server or the ACVP application before sending any authentication data. In the case of IPSec with a pre-shared key, the authentication of the Proxy server is implicit.  
 
