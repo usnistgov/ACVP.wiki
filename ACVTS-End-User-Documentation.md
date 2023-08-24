@@ -88,7 +88,7 @@ When a metadata object or certification is requested, it goes into the “Workfl
 </div>
 <br />
 
-Because of the auto-approve behavior in the demo environment, the requests will turn around very quickly.  In production, on the other hand, the ACVTS team is requiring users to email [acvts-prod@nist.gov](mailto:acvts-prod@nist.gov) and list each request that the user would like approved.  This email step is a temporary one, but is helping keep mistakenly-submitted requests from being approved while the user base is learning and ironing out their internal workflows.
+Because of the auto-approve behavior in the demo environment, the requests will turn around very quickly.  In production, on the other hand, the ACVTS team is requiring users to email [acvts-prod@nist.gov](mailto:acvts-prod@nist.gov) and list each request that the user would like approved.  This email step helps ensure high-quality ACVTS data.
 
 ## Step 3: Certifying a Test Session
 Once the user has the three requirements needed to certify a Test Session, the “PASSED” test session, an operating environment metadata object, and an implementation metadata object, they may request a certificate, or “certify”, performed via a PUT on the test session URL.
