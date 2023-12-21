@@ -11,7 +11,7 @@ For example, an operational environment named "Windows 10 Professional (64 bit) 
     {"acvVersion": "{acvp-version}"},
     {
         "name": "Windows 10 Professional (64 bit) on Intel Core i7-4790k (Haswell)",
-        "dependencyUrls": [
+        "dependencies": [
             {
                 "type": "Operating System",
                 "name": "Windows 10 Professional (64 bit)",
@@ -46,7 +46,7 @@ Often, there is no traditional operating system between a software and its proce
     {"acvVersion": "{acvp-version}"},
     {
         "name": "ACME CPU 1234",
-        "dependencyUrls": [
+        "dependencies": [
             {
                 "type": "Processor",
                 "name": "ACME CPU 1234",
